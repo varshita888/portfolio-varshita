@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/portfolio-varshita/static/css/main.488cfe53.css",
+    "main.js": "/portfolio-varshita/static/js/main.ece18111.js",
+    "static/js/453.635f5f07.chunk.js": "/portfolio-varshita/static/js/453.635f5f07.chunk.js",
+    "static/media/profile.jpg": "/portfolio-varshita/static/media/profile.de78af331e46e44c226d.jpg",
+    "index.html": "/portfolio-varshita/index.html",
+    "main.488cfe53.css.map": "/portfolio-varshita/static/css/main.488cfe53.css.map",
+    "main.ece18111.js.map": "/portfolio-varshita/static/js/main.ece18111.js.map",
+    "453.635f5f07.chunk.js.map": "/portfolio-varshita/static/js/453.635f5f07.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.488cfe53.css",
+    "static/js/main.ece18111.js"
+  ]
+}
